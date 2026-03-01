@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seconde Vie - Anti-Gaspi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>♻️ Seconde Vie</h1>
+        <p>Transformez vos restes en un nouveau festin !</p>
+    </header>
+
+    <main>
+        <section class="selection">
+            <h2>Qu'est-ce qu'il vous reste ?</h2>
+            <div class="buttons">
+                <button onclick="filtrer('riz')">🍚 Riz cuit</button>
+                <button onclick="filtrer('pates')">🍝 Pâtes</button>
+                <button onclick="filtrer('poulet')">🍗 Poulet rôti</button>
+                <button onclick="filtrer('pain')">🥖 Pain rassis</button>
+            </div>
+        </section>
+
+        <section id="resultats" class="grid-recettes">
+            </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
